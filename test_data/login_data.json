@@ -1,0 +1,29 @@
+{
+  "test_cases": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected": "success"
+    },
+    {
+      "username": "standard_user",
+      "password": "wrong123",
+      "expected": "failure"
+    },
+    {
+      "username": "wronguser",
+      "password": "secret_sauce",
+      "expected": "failure"
+    },
+    {
+      "username": "",
+      "password": "secret_sauce",
+      "expected": "failure"
+    },
+    {
+      "username": "standard_user",
+      "password": "",
+      "expected": "failure"
+    }
+  ]
+}

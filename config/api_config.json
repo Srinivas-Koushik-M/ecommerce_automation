@@ -1,0 +1,8 @@
+{
+  "qa": {
+    "base_url": "https://dummyjson.com"
+  },
+  "uat": {
+    "base_url": "https://dummyjson.com"
+  }
+}
