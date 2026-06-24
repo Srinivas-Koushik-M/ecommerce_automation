@@ -38,7 +38,7 @@ def pytest_runtest_makereport(item, call):
 
 from utils.config_reader import ConfigReader
 config = ConfigReader.read_config()
-
+from pages.login_page import LoginPage
 @pytest.fixture
 def logged_in_user(driver):
     driver.get(config["base_url"])
@@ -48,9 +48,7 @@ def logged_in_user(driver):
 
     return driver
 
-from pages.login_page import LoginPage
-
-
+#
 
 from utils.api_headers import APIHeaders
 @pytest.fixture
